@@ -1,0 +1,8 @@
+asset_id,stage,focus_subassembly,asset_type,modeled_failure_mode,main_degradation_signal,machine_identification_status,manufacturer,machine_name,model_from_nameplate,manufacturing_number,order_number,identity_evidence,sensor_configuration_status
+ZNG-01,Raw Material Conveyor,Conveyor drive,conveyor,Motor bearing wear,vibration_rms_mm_s,ASSUMED_REFERENCE_ARCHITECTURE_NOT_FACTORY_VERIFIED,,,,,,,UNVERIFIED_SENSORS_SYNTHETIC_VALUES
+ZNG-02,Marination Tumbler,Drum drive and gearbox,tumbler,Gearbox wear,vibration_rms_mm_s,ASSUMED_REFERENCE_ARCHITECTURE_NOT_FACTORY_VERIFIED,,,,,,,UNVERIFIED_SENSORS_SYNTHETIC_VALUES
+ZNG-03,Batter Applicator,Batter circulation pump,batter,Pump impeller fouling,pump_pressure_bar,ASSUMED_REFERENCE_ARCHITECTURE_NOT_FACTORY_VERIFIED,,,,,,,UNVERIFIED_SENSORS_SYNTHETIC_VALUES
+ZNG-04,Breading Drum,Drum drive and feeder,breader,Drum bearing wear,vibration_rms_mm_s,ASSUMED_REFERENCE_ARCHITECTURE_NOT_FACTORY_VERIFIED,,,,,,,UNVERIFIED_SENSORS_SYNTHETIC_VALUES
+ZNG-05,Continuous Fryer,Oil circulation pump and heating,fryer,Oil pump restriction,oil_flow_l_min,NAMEPLATE_DETAILS_USER_SUPPLIED_FRYER_ASSET_MAPPING_ASSUMED,JBT FoodTech,Stein M Fryer,M6 6 TFF,23410025,1170101,Nameplate details provided after site visit; assignment to synthetic ZNG-05 is a project mapping,UNVERIFIED_SENSORS_SYNTHETIC_VALUES
+ZNG-06,IQF Freezer,Evaporator fan and refrigeration,freezer,Evaporator fan degradation,fan_vibration_mm_s,ASSUMED_REFERENCE_ARCHITECTURE_NOT_FACTORY_VERIFIED,,,,,,,UNVERIFIED_SENSORS_SYNTHETIC_VALUES
+ZNG-07,Packaging Conveyor,Sealing drive and conveyor,pack,Sealing drive wear,motor_current_a,ASSUMED_REFERENCE_ARCHITECTURE_NOT_FACTORY_VERIFIED,,,,,,,UNVERIFIED_SENSORS_SYNTHETIC_VALUES
